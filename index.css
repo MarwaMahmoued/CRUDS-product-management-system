@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* main card */
+.crud {
+    width: 85%;
+    margin: 40px auto;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,.6);
+}
+
+/* header */
+.head {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.head h2 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.head p {
+    color: #ccc;
+    margin-top: 5px;
+}
+
+/* inputs */
+.input {
+    background: #111;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    height: 40px;
+    background: #1f1f1f;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 6px 0;
+    color: white;
+    transition: .3s;
+}
+
+input:focus {
+    outline: none;
+    background: #2a2a2a;
+    transform: scale(1.02);
+}
+
+/* price row */
+.price {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.price input {
+    flex: 1;
+}
+
+#total {
+    background: #8b0000;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+#total::before {
+    content: "Total: ";
+}
+
+/* buttons */
+button {
+    width: 100%;
+    height: 42px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+button:hover {
+    opacity: .85;
+    transform: scale(1.02);
+}
+
+/* search */
+.searchBlock {
+    background: #111;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.btnSearch {
+    display: flex;
+    gap: 10px;
+}
+
+.btnSearch button {
+    width: 50%;
+}
+
+/* table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #111;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+thead {
+    background: #222;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+tbody tr {
+    transition: .3s;
+}
+
+tbody tr:hover {
+    background: rgba(255,255,255,.05);
+}
+
+/* delete all */
+#deleteAll {
+    margin: 15px 0;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+    .crud {
+        width: 95%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    .btnSearch {
+        flex-direction: column;
+    }
+
+    .btnSearch button {
+        width: 100%;
+    }
+}
